@@ -55,7 +55,7 @@ def rag_by_transformers(prompt, model_name="Qwen/Qwen3-4B"):
 
     inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
 
-    outputs = model.generate(**inputs, max_new_tokens=100)  # type : ignore
+    outputs = model.generate(**inputs, max_new_tokens=100)  # type: ignore
 
     print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 
